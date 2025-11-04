@@ -1,0 +1,4 @@
+gcc -o main main.c -I"C:\Program Files\Npcap-SDK\Include" -L"C:\Program Files\Npcap-SDK\Lib" -lwpcap -lws2_32
+
+//change to dll:
+gcc -shared -o capture.dll capture.c -I"C:\Program Files\Npcap-SDK\Include" -L"C:\Program Files\Npcap-SDK\Lib\x64" -lpacket -lwpcap -lws2_32

@@ -1,0 +1,17 @@
+# Ignore virtual environment
+.venv/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore Python bytecode cache
+__pycache__/
+python_c_comb/
+# Optional: Ignore other Python build files
+*.pyc
+*.pyo
+*.pyd
+
+# Optional: Ignore environment files and logs
+.env
+*.log
